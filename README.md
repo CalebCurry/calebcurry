@@ -9,9 +9,9 @@
 
 ### Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [Don&#39;t trust your AI agent...](https://www.youtube.com/watch?v=Rlm1YkIkL-0)
 - [Local AI Full Course for Beginners - Get started with Local AI Models](https://www.youtube.com/watch?v=v44FANNm3OM)
 - [Deploy Software Like a Senior Engineer - System Design for Shipping to Production](https://www.youtube.com/watch?v=QnC5M0OphOc)
 - [Advanced SQL Full Course - Learn JSON, UUIDs, Indexes, and Full-text Search](https://www.youtube.com/watch?v=UtNminNN5VQ)
 - [AI made code cheap... Here&#39;s what you should do next](https://www.youtube.com/watch?v=pFD-njnTbRs)
-- [PostgreSQL Tutorial for Beginners - Full Course &lpar;1.5 Hours!&rpar;](https://www.youtube.com/watch?v=l1X9_4NsnyI)
 <!-- YOUTUBE:END -->
