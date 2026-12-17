@@ -9,9 +9,9 @@
 
 ### Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [Parallel AI Agents - How to Run Multiple Agents &lpar;Orchestration Patterns&rpar;](https://www.youtube.com/watch?v=oKVotyTSKX4)
 - [Don&#39;t trust your AI agent...](https://www.youtube.com/watch?v=Rlm1YkIkL-0)
 - [Local AI Full Course for Beginners - Get started with Local AI Models](https://www.youtube.com/watch?v=v44FANNm3OM)
 - [Deploy Software Like a Senior Engineer - System Design for Shipping to Production](https://www.youtube.com/watch?v=QnC5M0OphOc)
 - [Advanced SQL Full Course - Learn JSON, UUIDs, Indexes, and Full-text Search](https://www.youtube.com/watch?v=UtNminNN5VQ)
-- [AI made code cheap... Here&#39;s what you should do next](https://www.youtube.com/watch?v=pFD-njnTbRs)
 <!-- YOUTUBE:END -->
