@@ -9,9 +9,9 @@
 
 ### Latest YouTube Videos
 <!-- YOUTUBE:START -->
+- [Building AI Agents Full Course for Beginners - Build an AI Agent with Just Python](https://www.youtube.com/watch?v=O-uDMG8HcbY)
 - [Jarvis AI Assistant: Build It with Claude Code](https://www.youtube.com/watch?v=ZYxvUudim78)
 - [How to Run Multiple AI Agents in Parallel &lpar;AI Orchestration Patterns&rpar;](https://www.youtube.com/watch?v=oKVotyTSKX4)
 - [Don&#39;t trust your AI agent...](https://www.youtube.com/watch?v=Rlm1YkIkL-0)
 - [Local AI Full Course for Beginners - Get started with Local AI Models](https://www.youtube.com/watch?v=v44FANNm3OM)
-- [Deploy Software Like a Senior Engineer - System Design for Shipping to Production](https://www.youtube.com/watch?v=QnC5M0OphOc)
 <!-- YOUTUBE:END -->
